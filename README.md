@@ -4,6 +4,8 @@
 > O nome OAKBERRY pertence aos seus donos. Nenhum pedido é processado e nenhum dado é enviado.
 > Site oficial da marca: [oakberry.com](https://www.oakberry.com).
 
+**Demonstração online:** https://oakberry-conceito-experiencia-digit.vercel.app
+
 Uma releitura digital de uma marca de açaí: loja completa com cardápio, página de produto, um construtor de copo
 ("Monte seu OAK"), carrinho, checkout demonstrativo e confirmação de pedido, além das páginas da marca, contato e
 "sobre este conceito". O foco do projeto é **movimento com propósito**.
@@ -55,7 +57,7 @@ ligadas sem erro e celular sem rolagem lateral, e falha se aparecer erro no cons
 
 ```bash
 PORTA=3000 npm run teste
-URL_BASE=https://endereco-publicado npm run teste
+URL_BASE=https://oakberry-conceito-experiencia-digit.vercel.app npm run teste
 ```
 
 Cartão de teste: `4242 4242 4242 4242`, qualquer validade futura e qualquer CVV. O número do cartão não é guardado.
